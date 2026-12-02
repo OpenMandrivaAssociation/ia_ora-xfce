@@ -1,7 +1,7 @@
 Summary:	Ia Ora Mandriva Xfce theme
 Name:		ia_ora-xfce
 Version:	1.0.2
-Release:	10
+Release:	11
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
 URL:		https://www.mandrivalinux.com/
